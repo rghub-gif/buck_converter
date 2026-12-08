@@ -3262,7 +3262,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 107.95 62.23 0)
+		(at 107.95 62.23 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3273,7 +3273,7 @@
 		(fields_autoplaced yes)
 		(uuid "8ee07ba8-1f92-4a7a-a3bb-7fdbf9b35140")
 		(property "Reference" "#PWR015"
-			(at 107.95 68.58 0)
+			(at 107.95 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3284,13 +3284,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 107.95 67.31 0)
+			(at 110.49 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
