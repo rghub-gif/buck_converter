@@ -1971,6 +1971,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "This is experiment"
+		(exclude_from_sim no)
+		(at 200.914 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1d4ec2c5-93aa-457c-830e-9d412a4a1966")
+	)
 	(text "POWER SUPPLY 12V TO 5V BUCK CONVERTER"
 		(exclude_from_sim no)
 		(at 78.74 24.13 0)
