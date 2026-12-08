@@ -1976,7 +1976,7 @@
 		(at 200.914 50.8 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 2.54 2.54)
 			)
 		)
 		(uuid "1d4ec2c5-93aa-457c-830e-9d412a4a1966")
@@ -1991,6 +1991,7 @@
 		)
 		(uuid "42d80690-f7ef-45d5-9e18-9f3455ccba52")
 	)
+<<<<<<< HEAD
 	(text "HELLO MY NAME IS BARNEY"
 		(exclude_from_sim no)
 		(at 147.32 93.98 0)
@@ -2000,6 +2001,17 @@
 			)
 		)
 		(uuid "a2f977a2-2c49-4e1a-9633-c039a9bf77c6")
+=======
+	(text "This is another experiment"
+		(exclude_from_sim no)
+		(at 208.534 55.626 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "4f77ac48-28ed-45ce-b62d-bd5f0d30dbf0")
+>>>>>>> 0c113f42d7b42818528ee25793d85c72f62e2728
 	)
 	(junction
 		(at 77.47 34.29)
