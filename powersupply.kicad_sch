@@ -1976,7 +1976,7 @@
 		(at 200.914 50.8 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 2.54 2.54)
 			)
 		)
 		(uuid "1d4ec2c5-93aa-457c-830e-9d412a4a1966")
@@ -1990,6 +1990,16 @@
 			)
 		)
 		(uuid "42d80690-f7ef-45d5-9e18-9f3455ccba52")
+	)
+	(text "This is another experiment"
+		(exclude_from_sim no)
+		(at 208.534 55.626 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "4f77ac48-28ed-45ce-b62d-bd5f0d30dbf0")
 	)
 	(junction
 		(at 77.47 34.29)
