@@ -1991,6 +1991,16 @@
 		)
 		(uuid "42d80690-f7ef-45d5-9e18-9f3455ccba52")
 	)
+	(text "HELLO MY NAME IS BARNEY"
+		(exclude_from_sim no)
+		(at 147.32 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a2f977a2-2c49-4e1a-9633-c039a9bf77c6")
+	)
 	(junction
 		(at 77.47 34.29)
 		(diameter 0)
